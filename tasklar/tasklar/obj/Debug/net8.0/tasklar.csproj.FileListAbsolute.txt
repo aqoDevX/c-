@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\bin\Debug\net8.0\tasklar.exe
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\bin\Debug\net8.0\tasklar.deps.json
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\bin\Debug\net8.0\tasklar.runtimeconfig.json
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\bin\Debug\net8.0\tasklar.dll
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\bin\Debug\net8.0\tasklar.pdb
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\tasklar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\tasklar.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\tasklar.AssemblyInfo.cs
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\tasklar.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\tasklar.dll
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\refint\tasklar.dll
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\tasklar.pdb
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\tasklar.genruntimeconfig.cache
+C:\Users\user\Desktop\back end  vs\tasklar\tasklar\obj\Debug\net8.0\ref\tasklar.dll
